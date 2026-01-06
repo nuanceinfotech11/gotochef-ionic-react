@@ -1,0 +1,3889 @@
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500&display=swap");
+
+body {
+  font-family: "Open Sans", sans-serif !important;
+}
+
+iframe {
+  margin: 0;
+  border: none;
+}
+
+.w-full {
+  width: 100%;
+}
+
+:host(.button-solid) {
+  --box-shadow: none;
+}
+
+.ion-page>ion-content::part(scroll) {
+  padding-top: 80px;
+}
+
+.scroll-y{
+  z-index: 999;
+}
+/* Header */
+
+.LogoGroup {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 10px;
+}
+
+.LogoGroup .mainLogo {
+  width: 35px;
+}
+
+.LogoGroup .logoTag {
+  height: 30px;
+  object-fit: contain;
+}
+
+.IconBtn {
+  width: 40px;
+  min-width: 40px;
+  height: 40px !important;
+  min-height: auto;
+  --overflow: visible;
+}
+
+.IconBtn::part(native) {
+  padding: 0;
+}
+
+.IconBtn img {
+  width: 24px;
+}
+
+.IconBtn.button-small {
+  width: 30px;
+  min-width: 30px;
+  height: 30px !important;
+}
+
+.SerchBox {
+  position: relative;
+}
+
+.searchBar {
+  position: relative;
+  padding: 0;
+  --box-shadow: none;
+  --border-radius: 10px;
+}
+
+.searchBar input {
+  border: 1px solid #ccc !important;
+  padding: 8px 65px 8px 15px !important;
+}
+
+.searchBar .searchbar-clear-button {
+  right: 40px;
+}
+
+.searchBar .searchbar-search-icon {
+  top: 50%;
+  transform: translateY(-50%);
+  display: none !important;
+}
+
+.SerchBtn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  right: 0;
+}
+
+/* Header end */
+
+/* Footer */
+
+.FooterTab {
+  --background: #f2f2f2;
+  border: 0;
+  padding: 8px 0px;
+}
+
+.TabIcon {
+  width: 25px;
+  margin-bottom: 5px;
+}
+
+/* Footer end */
+
+/* Titles */
+
+.TitleHead {
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  flex-wrap: wrap;
+}
+
+.TitleHead ion-label {
+  color: #00000052;
+  font-weight: bold;
+}
+
+.TitleHead ion-title {
+  font-weight: 600;
+  color: var(--ion-color-primary);
+  font-size: 18px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  padding: 0;
+  letter-spacing: 0;
+  text-transform: capitalize;
+}
+
+.TitleHead ion-title.ion-color-dark {
+  color: var(--ion-color-dark);
+}
+
+.TitleHead ion-text {
+  font-size: 14px;
+  white-space: normal;
+  line-height: 20px;
+}
+
+.TitleHead .backBtn {
+  width: 40px;
+  min-height: 40px;
+  margin-left: -6px;
+}
+
+.backBtn::part(native) {
+  padding: 0;
+}
+
+/* Sub Category Title */
+
+.CategoryInfoTitle {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  overflow: hidden;
+}
+
+.subCate-thumb {
+  border: 1px solid #ccc;
+  border-radius: 15px;
+  padding: 12px;
+  width: 65px;
+  height: 65px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 65px;
+}
+
+.subCate-details {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.TitleHead .subCate-details ion-title {
+  color: var(--ion-color-dark);
+}
+
+.subCate-details span {
+  color: #666;
+}
+
+.subCateTab {
+  border-bottom: 5px solid #f2f2f2;
+}
+
+.subCateTab::-webkit-scrollbar {
+  height: 0;
+}
+
+.subCateTab ion-segment-button::part(native) {
+  padding: 16px;
+}
+
+.subCategoryCard {
+  width: 65px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.subCategoryThumb {
+  width: 65px;
+  min-width: 65px;
+  height: 65px;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 15px;
+}
+
+.subCategoryTitle {
+  font-size: 14px;
+  text-transform: capitalize;
+  letter-spacing: 0;
+  white-space: normal;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  height: 32px;
+  color: #515151;
+}
+
+/* Sub Category Title end */
+
+/* Titles end */
+
+/* Product */
+
+.ProductCard {
+  margin: 6px;
+  box-shadow: none;
+  position: relative;
+  padding: 10px;
+  height: auto;
+}
+
+.ProductCard::part(native) {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.ProductThumb {
+  padding: 10px 25px;
+  position: relative;
+}
+
+.MainProductThumb {
+  display: flex;
+  aspect-ratio: 1;
+  object-fit: contain;
+}
+
+.SmartKitchen {
+  position: absolute;
+  top: 5px;
+  left: 0;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.counter {
+  position: relative;
+}
+
+.counter span {
+  position: absolute;
+  top: -14px;
+  right: -8px;
+  font-size: 10px;
+  font-weight: 600;
+  color: var(--ion-color-primary);
+}
+
+.SmartKitchen img.icon-img {
+  width: 20px;
+}
+
+.BookMark {
+  position: absolute;
+  right: 0;
+  top: 5px;
+  display: flex;
+  flex-direction: column;
+  row-gap: 21px;
+}
+
+.manage-product .swiper {
+  padding-right: 18%;
+}
+
+@media (max-width: 320px) {
+  .manage-product .swiper {
+    padding-right: 0;
+  }
+}
+
+.ProductDetails {
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex: 1;
+}
+
+.ProductTitle {
+  font-size: 14px;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  text-align: left;
+  line-height: 18px;
+  min-height: 36px;
+}
+
+.ProductBrandname {
+  font-size: 14px;
+  text-align: left;
+  font-weight: 600;
+  display: block;
+  color: #111;
+}
+
+.PriceRating {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  text-align: left;
+}
+
+.CurrentPrice {
+  line-height: normal;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.PriceText {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 7px;
+}
+
+.RateDesign {
+  font-weight: 600;
+  margin: 0;
+  padding: 5px 10px;
+  height: auto;
+  color: #fff;
+  background: #ffc10e;
+  font-size: 10px;
+  line-height: normal;
+  gap: 5px;
+  align-items: center;
+}
+
+.RateDesign span {
+  line-height: normal;
+}
+
+.RateDesign ion-icon {
+  width: 10px;
+  height: 10px;
+  margin: 0;
+}
+
+.OfferInfo {
+  display: flex;
+  /* align-items: center;
+  justify-content: space-between; */
+  gap: 6px;
+}
+
+.OldPrice {
+  font-size: 13px;
+  color: #999;
+  text-decoration: line-through;
+  font-weight: 600;
+}
+
+.offerBedge {
+  font-weight: 600;
+  margin: 0;
+  border-radius: 5px;
+  padding: 5px 5px;
+  height: auto;
+  color: #00a94f;
+  background: #e6f6f1;
+  font-size: 10px;
+  line-height: normal;
+}
+
+.AddToCartBtn {
+  margin: auto 0 0;
+  --border-color: #999;
+  --border-width: 1px;
+  width: 100%;
+}
+
+.AddToCartBtn::part(native) {
+  padding: 0 20px;
+}
+
+.addText {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  color: #125b7b;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.addText ion-icon {
+  color: #125b7b;
+}
+
+/* Category Product */
+
+.CategoryCard {
+  text-align: center;
+  margin: 0;
+  box-shadow: none;
+  padding: 15px;
+}
+
+.CategoryCard::part(native) {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* .CategoryThumb {
+  padding: 25px;
+  aspect-ratio: 1;
+  width: 100%;
+  border-radius: 100%;
+  background: #f2f2f2;
+  overflow: hidden;
+} */
+
+.CategoryThumb img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.CategoryTitle {
+  font-size: 18px;
+  color: #555;
+  font-weight: 600;
+}
+
+/* Category Product end */
+
+/* Product end */
+
+/* Modal Popup */
+
+.loginModal::part(content) {
+  height: auto;
+  margin-top: auto;
+  border-radius: 30px 30px 0 0;
+  overflow: visible;
+  background: #efeff1;
+}
+
+.ForgotModal::part(content) {
+  height: auto;
+  border-radius: 30px;
+  background: #efeff1;
+  width: 90%;
+}
+
+.loginModal::part(backdrop),
+.ForgotModal::part(backdrop) {
+  opacity: 0.8 !important;
+}
+
+.loginContainer {
+  padding: 0 35px 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.loginContainer .closeButton {
+  margin: -20px auto 0;
+  width: 40px;
+  height: 40px;
+  --border-radius: 3px;
+  --background: #fff;
+}
+
+.loginContainer .closeButton ion-icon {
+  fill: var(--ion-color-primary);
+}
+
+.loginContainer .title {
+  text-align: center;
+  display: block;
+  padding: 30px 0px;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.loginForm {
+  width: 100%;
+  margin: 0 0 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.loginInput {
+  position: relative;
+}
+
+.loginInput img {
+  position: absolute;
+  z-index: 3;
+  top: 50%;
+  transform: translateY(-50%);
+  left: 15px;
+}
+
+.loginInput ion-input input {
+  padding-left: 50px !important;
+}
+
+.forgotPass {
+  font-size: 13px;
+  padding: 10px 0;
+  color: #515151;
+}
+
+.contactNumber-inputGroup {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 0 0 20px;
+  width: 100%;
+  max-width: 270px;
+}
+
+.contactNumber-inputGroup ion-text {
+  font-size: 22px;
+}
+
+.contactNumber-inputGroup ion-text.error-text {
+  font-size: 14px;
+  display: block;
+  width: 100%;
+  text-align: center;
+  color: #ff0000;
+}
+
+.loginContainer ion-input {
+  --padding-top: 10px;
+  --padding-end: 15px;
+  --padding-bottom: 10px;
+  --padding-start: 15px;
+  --background: #fff;
+  font-size: 14px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+}
+
+.loginContainer ion-input input {
+  min-height: 44px;
+  color: #111 !important
+}
+
+.OTPGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+  max-width: 270px;
+  margin: auto;
+}
+
+.OTPInput {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+.OTPInput input {
+  width: 44px;
+  height: 44px;
+  min-width: 44px;
+  border: 1px solid #ddd;
+  text-align: center;
+}
+
+.OTPInput ion-input {
+  min-width: 44px;
+  max-width: 44px;
+  border-radius: 0;
+  --padding-top: 5px;
+  --padding-end: 5px;
+  --padding-bottom: 5px;
+  --padding-start: 5px;
+  text-align: center;
+}
+
+.OTPInput ion-input input {
+  text-align: center;
+}
+
+.btnGroup {
+  display: flex;
+  gap: 15px;
+  width: 100%;
+}
+
+.btnGroup img {
+  width: 17px;
+}
+
+.btnGroup ion-button {
+  margin: 0;
+  width: 100%;
+  min-width: fit-content;
+  min-height: 44px;
+}
+
+.btnGroup ion-button.yallow-btn {
+  --background: #f3ae26;
+}
+
+.resendCode {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  color: #515151;
+}
+
+.resendCode ion-text {
+  color: var(--ion-color-primary);
+  font-weight: 600;
+}
+
+.resendCode ion-button::part(native) {
+  padding: 5px;
+  letter-spacing: 0;
+  font-weight: bold;
+}
+
+.orDivider {
+  display: flex;
+  justify-content: center;
+  margin: 25px 0;
+  align-items: center;
+  position: relative;
+  gap: 10px;
+}
+
+.orDivider:after {
+  content: "";
+  width: 100px;
+  height: 1px;
+  background: #ddd;
+}
+
+.orDivider:before {
+  content: "";
+  width: 100px;
+  height: 1px;
+  background: #ddd;
+}
+
+.orDivider span {
+  font-size: 16px;
+  font-weight: bold;
+  color: #bbb;
+}
+
+.SignupGroup {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+}
+
+.SignupSocials {
+  display: flex;
+  gap: 30px;
+}
+
+.SignupSocials ion-button {
+  margin: 0;
+  height: auto;
+}
+
+.SignupSocials ion-button::part(native) {
+  padding: 0;
+}
+
+.SignupSocials ion-button img {
+  height: 34px;
+}
+
+.SignupGroup ion-text {
+  font-size: 18px;
+  color: #515151;
+}
+
+.TermsGroup {
+  margin: 30px -30px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.checkGroup {
+  display: flex;
+  gap: 10px;
+}
+
+.checkGroup ion-checkbox {
+  min-width: fit-content;
+}
+
+.checkGroup ion-text {
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.checkGroup ion-text ion-text {
+  color: #1a42ba;
+}
+
+.checkGroup ion-text ion-button::part(native) {
+  padding: 0;
+}
+
+.ForgotModal .loginContainer {
+  padding: 0 30px 30px;
+}
+
+.ForgotModal .loginForm {
+  margin: 0;
+  gap: 20px;
+}
+
+.ForgotModal .btnGroup {
+  justify-content: center;
+}
+
+.ForgotModal .btnGroup ion-button {
+  width: fit-content;
+}
+
+@media (max-width: 375px) {
+  .checkGroup ion-text {
+    font-size: 12px;
+  }
+
+  .checkGroup ion-text ion-button {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 360px) {
+  .loginContainer .title {
+    font-size: 22px;
+  }
+}
+
+@media (max-width: 320px) {
+  .loginContainer .title {
+    padding: 20px 0px;
+    font-size: 16px;
+  }
+
+  .contactNumber-inputGroup ion-input input {
+    min-height: 40px;
+  }
+
+  .OTPInput ion-input {
+    min-width: 40px;
+    max-width: 40px;
+  }
+
+  .OTPInput ion-input input {
+    min-height: 40px;
+  }
+
+  .orDivider span,
+  .resendCode {
+    font-size: 14px;
+  }
+
+  .SignupGroup ion-text {
+    font-size: 16px;
+  }
+
+  .checkGroup ion-text,
+  .checkGroup ion-text ion-button {
+    font-size: 10px;
+  }
+
+  .SignupGroup {
+    gap: 15px;
+    margin: 0 0 20px;
+  }
+}
+
+/* Modal Popup end */
+
+/* globle */
+
+.bottom-shadow {
+  box-shadow: 0 -5px 0 inset #f2f2f2;
+}
+
+.bottom-shadow .SaveMoreText {
+  font-size: 8px;
+  background-color: #cccccc36;
+}
+
+.BrandQnty {
+  display: flex;
+  align-items: start;
+  gap: 30px;
+}
+
+.BrandName {
+  display: flex;
+  flex-direction: column;
+  row-gap: 5px;
+}
+
+.mr-auto {
+  margin-right: auto;
+}
+
+.ml-auto {
+  margin-left: auto;
+}
+
+.dark {
+  color: var(--ion-color-dark);
+}
+
+.header-md::after {
+  display: none;
+}
+
+ion-button {
+  margin: 0;
+  text-transform: capitalize;
+  font-weight: 600;
+  letter-spacing: 0;
+  min-height: 44px;
+}
+
+ion-button.button-default {
+  min-height: auto;
+  --box-shadow: none;
+}
+
+/* ion-button img {
+   width: 20px;
+} */
+
+ion-button .button-inner {
+  gap: 10px !important;
+}
+
+ion-button ion-icon::slotted(ion-icon[slot="start"]) {
+  margin-right: 10px;
+}
+
+ion-button.button-outline {
+  --border-width: 1px;
+}
+
+.flex {
+  display: flex;
+}
+
+.mr-05 {
+  margin-right: 5px;
+}
+
+.px-6 {
+  padding-right: 6px;
+  padding-left: 6px;
+}
+
+.mb-1 {
+  margin-bottom: 10px;
+}
+
+.FormGroup {
+  margin-bottom: 20px;
+}
+
+.FormGroup ion-text {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 10px;
+  font-size: 16px;
+}
+
+.fillInput {
+  background: #f1f1f1;
+  border-radius: 5px;
+  font-size: 16px;
+  min-height: 44px;
+  padding: 5px 15px !important;
+}
+
+.fillInput input {
+  padding: 0 !important;
+}
+
+.fillInput textarea {
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+  line-height: 24px;
+}
+
+.fillTextarea {
+  min-height: 80px;
+  padding: 5px;
+}
+
+.FormGroup .extraInfo {
+  font-size: 12px;
+  color: #999;
+  margin: 10px 0 0;
+  display: block;
+}
+
+.BtnGroup {
+  display: flex;
+  gap: 15px;
+}
+
+.BtnGroup ion-button {
+  width: 100%;
+}
+
+/* globle end */
+
+/* swiper */
+
+.swiper-pagination {
+  position: unset;
+}
+
+.swiper-pagination-bullet {
+  border: 1px solid var(--ion-color-primary);
+  opacity: 1;
+  background: transparent !important;
+}
+
+.swiper-pagination-bullet.swiper-pagination-bullet-active {
+  background: var(--ion-color-primary) !important;
+}
+
+/* Fill segment */
+
+.FillSegment ion-segment-button {
+  color: var(--ion-color-primary);
+  text-transform: capitalize;
+  font-size: 16px;
+  letter-spacing: 0;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.FillSegment ion-segment-button::part(indicator) {
+  height: 48px;
+}
+
+.FillSegment ion-segment-button::part(indicator-background) {
+  height: 100%;
+}
+
+.FillSegment ion-segment-button.segment-button-checked {
+  color: #fff;
+}
+
+/* Fill segment end */
+
+/* review card */
+
+.reviewsCard {
+  background-color: #f8f6f4;
+  border-radius: 15px;
+  box-shadow: 0px 5px 10px -5px rgba(0, 0, 0, 0.2);
+  padding: 15px;
+  margin: 0 0 15px;
+}
+
+.reviewDetails {
+  display: flex;
+  gap: 15px;
+}
+
+.reviewThumb {
+  width: 40px;
+  min-width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.reviewThumb img {
+  height: 100%;
+  object-fit: cover;
+  width: 100%;
+}
+
+.reviewInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.reviewTitle {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  align-items: center;
+}
+
+.reviewName-info {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.reviewName-info ion-text {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.reviewName-info span {
+  font-size: 13px;
+  color: #555;
+}
+
+.ratingStar {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.reviewDescription ion-text {
+  font-size: 14px;
+  line-height: 20px;
+}
+
+/* review card end */
+
+/* recipe card */
+
+.recipeCard {
+  margin: 10px;
+  background: #f8f6f4;
+  border-radius: 15px;
+  box-shadow: 0px 5px 10px -5px rgba(0, 0, 0, 0.2);
+}
+
+.recipeHead {
+  display: flex;
+  gap: 15px;
+  padding: 12px;
+}
+
+.recipeHead .reviewName-info span {
+  color: var(--ion-color-primary);
+}
+
+.recipeMainThumb {
+  width: 100%;
+  line-height: 0;
+  height: 150px;
+}
+
+.recipeMainThumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.recipeDetails {
+  padding: 12px;
+}
+
+.recipeDetails .title {
+  font-size: 16px;
+  display: block;
+  font-weight: 600;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  overflow: hidden;
+  margin: 0 0 5px;
+}
+
+.recipeDetails .description {
+  display: block;
+  font-size: 14px;
+  margin: 0 0 15px;
+}
+
+.LevelInfo {
+  font-size: 14px;
+}
+
+.lavelRating {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.lavelRating .IconBtn {
+  width: 32px;
+  min-width: 32px;
+  height: 32px !important;
+}
+
+.lavelRating .IconBtn {
+  width: 32px;
+  min-width: 32px;
+  height: 32px !important;
+}
+
+/* QtyBlock */
+
+.QtyBlock {
+  display: flex;
+  align-items: center;
+  border: 1px solid #cfd8de;
+  padding: 5px 10px;
+  border-radius: 30px;
+  margin-left: auto;
+}
+
+.QtyBlock .IconBtn {
+  width: 20px;
+  min-width: 20px;
+  height: 20px !important;
+}
+
+.QtyBlock ion-input {
+  min-width: 30px;
+  text-align: center;
+  min-height: 20px;
+  font-size: 12px;
+  width: 30px;
+  color: #111;
+}
+
+.QtyBlock ion-input input {
+  padding: 0 !important;
+}
+
+.QtyBlock .IconBtn ion-icon {
+  width: 16px;
+  height: 16px;
+}
+
+/* QtyBlock end */
+
+.CouponInput {
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  height: 50px;
+  font-size: 9px;
+}
+
+.ApplyBtn {
+  position: absolute;
+  right: 3px;
+  top: 3px;
+  z-index: 999;
+}
+
+.CouponGroup {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+}
+
+.BgColor {
+  background: #e8edf7;
+  text-align: center;
+  font-size: 18px;
+  font-weight: 900;
+  color: #3d6fe0;
+}
+
+.Divider {
+  width: 92%;
+  display: block;
+  height: 1px;
+  background: #000;
+  margin: auto;
+}
+
+.AddressBlock {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 1px solid #ccc;
+  padding: 10px;
+  border-radius: 5px;
+  gap: 10px;
+  margin: 0 0 10px;
+}
+
+.myModel::part(content) {
+  height: 500px;
+  margin-top: auto;
+  border-radius: 30px 30px 0 0;
+  overflow: visible;
+  background: #efeff1;
+}
+
+.AddressSearch {
+  --box-shadow: none;
+  --border-radius: 10px;
+  padding-inline-start: 0;
+  padding-inline-end: 0;
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+.AddressSearch .searchbar-input-container {
+  border: 1px solid #ccc;
+  border-radius: 10px;
+}
+
+.vegIcon {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+
+.vegIcon img {
+  max-width: 20px;
+  width: 40px;
+  border-radius: 0px !important;
+  position: absolute;
+  z-index: 2;
+  top: 17px;
+  left: 17px;
+}
+
+.saveIcon {
+  position: absolute;
+  right: 0px;
+  top: 8px;
+  z-index: 2;
+  width: 100%;
+  max-width: 50px;
+  height: 40px !important;
+  min-height: auto;
+  --overflow: visible;
+}
+
+.productRecipe {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.productRecipe span {
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.productRecipe ion-label {
+  font-size: 14px;
+  color: #9a1a0a;
+}
+
+.productRecipe ion-icon {
+  font-size: 8px;
+  color: #9a1a0a;
+}
+
+.productRecipe img {
+  width: 100%;
+  max-width: 20px;
+  border-radius: 100px;
+}
+
+.ProfileRecipe {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding-top: 3px;
+}
+
+.GreenDesign {
+  font-weight: 600;
+  margin: 0;
+  padding: 5px 7px;
+  height: auto;
+  color: #fff;
+  background: #00a032;
+  font-size: 12px;
+  line-height: normal;
+}
+
+.GreenDesign span {
+  line-height: normal;
+}
+
+.GreenDesign ion-icon {
+  width: 12px;
+  height: 12px;
+}
+
+/* .searchbar-input-container ion-icon {
+  display: none;
+} */
+.AddAddress {
+  display: flex;
+  gap: 10px;
+  border-radius: 5px;
+}
+
+.AddAddress .Address {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: -10px;
+}
+
+.AddressMainBlock {
+  background: #fff;
+  box-shadow: 0px -19px 10px #ccc;
+  border-radius: 15px;
+}
+
+.Address {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  align-items: start;
+  color: #000;
+}
+
+.FlexCol {
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+}
+
+.SlidesRecipes img {
+  width: 100%;
+}
+
+/* .CustomGap {
+   gap: 10px;
+} */
+
+.RecipePro {
+  aspect-ratio: 1;
+  width: 100%;
+  position: relative;
+}
+
+.RecipePro img {
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  object-fit: cover;
+  position: relative;
+}
+
+.TimeingBar {
+  position: absolute;
+  bottom: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  left: 10px;
+  right: 10px;
+  background: var(--ion-color-primary);
+  padding: 5px;
+  border-radius: 5px;
+  font-size: 10px;
+  color: #fff;
+}
+
+.bottomRecipe {
+  padding-top: 3px;
+}
+
+.ReciRow {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.RecentUserImg {
+  width: 100%;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 10px;
+  position: relative;
+}
+
+.BottomBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.RecentMeta {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.TitelMeta {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  font-size: 12px;
+}
+
+.commenbar {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+}
+
+.FlameFire ion-icon {
+  color: red;
+}
+
+.TimeMeta ion-icon {
+  color: green;
+}
+
+.CustomGaps {
+  margin: 0px;
+  box-shadow: none;
+  position: relative;
+  padding: 10px;
+  height: 100%;
+}
+
+.RecipiPros img {
+  border-radius: 10px;
+  width: 100%;
+  height: 100px;
+  object-fit: cover;
+}
+
+.UserMetas ion-title {
+  font-size: 14px;
+}
+
+.UserMetas ion-label {
+  font-size: 11px;
+}
+
+.BootomViewCart {
+  position: fixed;
+  bottom: 0px;
+  left: 0;
+  right: 0;
+  width: 100%;
+  background: #fff;
+  box-shadow: 0 0 10px #ccc;
+  z-index: 999;
+}
+
+.FlexCols {
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.FlexPro {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.BootomViewCart .addButn {
+  align-items: center;
+}
+
+.addButn {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+.MenuMainLogo {
+  width: 50px;
+}
+
+.MenuHead ion-toolbar {
+  --background: #fff;
+  padding: 0;
+  box-shadow: 0 0 10px #ccc;
+  border-radius: 0px 0px 15px 15px;
+}
+
+.BgNone {
+  background: none;
+}
+
+#cart-page ion-title {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.AddressText {
+  font-size: 12px;
+}
+
+.PolicyText {
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+.padd-80 {
+  padding-bottom: 80px;
+}
+
+/* Order-list */
+.order-list {
+  border: 1px solid #bd130a;
+  border-radius: 5px;
+}
+
+.order-address {
+  padding-right: 60px;
+}
+
+.order-btn {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.order-btn ion-button {
+  min-height: 35px !important;
+}
+
+/* wish-list */
+.wish-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.wish-list h5 {
+  color: #bd130a;
+}
+
+.wish-text {
+  padding: 0px 20px;
+}
+
+/* change password */
+.Chng-input ion-input {
+  border: 1px solid #efeff1;
+  border-radius: 5px;
+  margin: 20px 0px;
+}
+
+.Chng-input ion-input input {
+  padding-left: 20px !important;
+}
+
+.Change-Password {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.PswdloginForm {
+  width: 100%;
+  margin: 0 0 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.reset-btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Edit Profile */
+.profile-upload>input {
+  display: none;
+}
+
+.profile-upload {
+  border: 1px solid #cccccc75;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 30px;
+  align-items: center;
+  margin: auto;
+  border-radius: 6px;
+}
+
+.EditprofileImg img {
+  max-width: 170px;
+  width: 100%;
+  border-radius: 87px;
+  object-fit: cover;
+}
+
+.EditprofileImg {
+  display: flex;
+  justify-content: center;
+  position: relative;
+}
+
+.EditProfile {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 11px;
+  background: #ffffff;
+  padding: 12px;
+  border-radius: 50px;
+  border: 1px solid #ccc;
+}
+
+label.EditProfile img {
+  max-width: 15px;
+}
+
+.Edit-input ion-label {
+  color: #00000082 !important;
+}
+
+.Edit-input ion-input {
+  color: #00000094;
+  letter-spacing: 1px;
+  font-weight: bold;
+}
+
+.Pofile-Accordian ion-text {
+  color: #00000082;
+}
+
+.edit-profile-box ion-label {
+  font-size: 15px;
+}
+
+.UpdateBtn {
+  padding: 30px 0px;
+}
+
+.Radio-box {
+  border-bottom: 1px solid #ccc;
+}
+
+.Radio-box h5 {
+  padding-bottom: 10px;
+  font-size: 16px;
+}
+
+.textAreaField h5 {
+  font-size: 16px;
+}
+
+.RadioField {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.RadioBtn {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.RadioBtn ion-radio {
+  height: 15px;
+  width: 15px;
+}
+
+.textAreaField ion-textarea {
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  border-radius: 5px;
+  width: 100%;
+  min-height: 150px;
+}
+
+.Pofile-Accordian ion-icon {
+  font-size: 14px;
+}
+
+.Pofile-Accordian ion-item button {
+  padding: 0;
+}
+
+.Pofile-Accordian {
+  border-bottom: 1px solid #cccccc96;
+}
+
+.image-upload {
+  position: absolute;
+  top: 94px;
+  margin-left: 143px;
+}
+
+.text-button {
+  font-size: 16px;
+  height: auto;
+  min-height: auto;
+}
+
+.text-button::part(native) {
+  padding: 5px;
+}
+
+.datetime-wrapper .picker-toolbar-button {
+  display: none !important;
+}
+
+.FillSegment ion-label {
+  white-space: normal;
+  margin: 0px;
+}
+
+/* profile */
+
+.personalTab ion-segment-button::part(native) {
+  margin: 0;
+}
+
+.profile-content {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 10px;
+  justify-content: center;
+  position: relative;
+  padding-bottom: 20px;
+  margin-top: -60px;
+  background-color: #ffffff;
+  box-shadow: 0 5px 15px -5px rgba(0, 0, 0, 15%);
+  border-radius: 10px;
+}
+
+.profileImg img {
+  width: 100%;
+  border-radius: 50%;
+  max-width: 120px;
+  min-height: 120px;
+  margin-top: -50px;
+  border: 10px solid #fff;
+  object-fit: cover;
+}
+
+.profile-content ion-label {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.profile-top-bg {
+  background: #ececec;
+  width: 100%;
+  height: 140px;
+}
+
+.profileSpace {
+  background-color: #ffffff;
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0%), 0 6px 20px 0 rgba(0, 0, 0, 12%);
+}
+
+.profile-content h5 {
+  color: #9a1504;
+  font-size: 20px;
+}
+
+.profile-content h1 {
+  font-weight: 600;
+}
+
+.profile-content .IonLabel {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+
+.Profile-bio {
+  padding: 20px 15px;
+  background-color: #ffffff;
+  box-shadow: 0 2px 15px -5px rgba(0, 0, 0, 15%);
+  border-radius: 10px;
+}
+
+.profileBioText {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+}
+
+.profileBioText ion-text {
+  font-size: 14px;
+  color: #00000047;
+  font-weight: bold;
+}
+
+.profileBioText ion-text:first-child {
+  color: #9a1504;
+}
+
+.personalTab {
+  background-color: transparent;
+  border-radius: 0px;
+  display: flex;
+  justify-content: center;
+}
+
+.personalTab .segment-button-checked {
+  /* border-bottom: 5px solid #9a1a0a; */
+  --background: none;
+  --background-checked: none;
+  --background-hover: none;
+  --background-hover-opacity: 0;
+  --background-focused: none;
+  --background-focused-opacity: 0;
+  --border-radius: none;
+  --border-width: none;
+  --border-color: none;
+  --border-style: none;
+  --indicator-box-shadow: none;
+  transition: color 0.15s linear 0s, opacity 0.15s linear 0s;
+}
+
+.personalTab ion-segment-button {
+  border-bottom: 1px solid #9a1a0a;
+  border-radius: 0px !important;
+}
+
+.personalTab ion-segment-button::before {
+  margin: 5px 0px;
+  transition: opacity 160ms ease-in-out 100ms;
+  border-left: 0px solid #fff;
+  content: "";
+  opacity: 0;
+  will-change: opacity;
+}
+
+.personalTab ion-label {
+  font-size: 12px;
+  text-align: left !important;
+  font-weight: bold;
+  color: #000;
+}
+
+.CardBtn {
+  height: auto;
+  width: 100%;
+}
+
+.CardBtn::part(native) {
+  padding: 5px;
+}
+
+.DashBoardImg {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  width: 100%;
+  height: 100%;
+  padding: 10px;
+  transition: linear 0.5s;
+}
+
+.personalimages {
+  border-radius: 10px;
+  background-color: #fff;
+  max-width: 60px;
+  padding: 10px;
+  aspect-ratio: 1;
+  object-fit: contain;
+}
+
+.DashBoardImg ion-text {
+  font-weight: 600;
+  font-size: 12px;
+}
+
+/* Dashboard */
+
+.passionateText {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  position: relative;
+  padding-bottom: 50px;
+}
+
+.passionateText img {
+  max-width: 40px;
+  aspect-ratio: 1;
+  object-fit: contain;
+}
+
+.passionateText ion-text {
+  color: #9a1a0a;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.passionateText::after {
+  content: "";
+  width: 2px;
+  height: 40px;
+  background: #00000047;
+  position: absolute;
+  top: 45px;
+  left: 20px;
+}
+
+.prohomeText {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  position: relative;
+}
+
+.profileLock {
+  position: relative;
+}
+
+.profileLock img {
+  max-width: 40px;
+  aspect-ratio: 1;
+  object-fit: contain;
+  border: 2px solid #0000003f;
+  border-radius: 100%;
+}
+
+ul.ProHomeList {
+  padding: 0px;
+  list-style-type: none;
+  margin: 0px;
+}
+
+ul.ProHomeList li {
+  font-size: 8px;
+  margin-top: 6px;
+  font-weight: bold;
+  color: #0000007a;
+}
+
+ul.ProHomeList li::before {
+  content: "-";
+  padding: 3px;
+}
+
+.prohomeText ion-text {
+  font-weight: bold;
+  color: #0000009e;
+}
+
+.prohomeText ion-icon {
+  position: absolute;
+  left: 30px;
+  width: 14px;
+  top: 0px;
+  height: 14px;
+}
+
+.LadderContent {
+  border-bottom: 1px solid #9a1a0a;
+  padding: 15px 0px;
+}
+
+.ViewsContent .TotalViews ion-text {
+  font-size: 16px;
+  font-weight: bold;
+  color: #9a1a0a;
+}
+
+.TotalViews {
+  display: flex;
+  align-items: center;
+  justify-content: left !important;
+}
+
+.ViewsContent ion-text {
+  font-size: 10px;
+  color: #000;
+  font-weight: bold;
+}
+
+.RecipeContent img {
+  width: 100%;
+  max-width: 18px;
+}
+
+.RecipeContent {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.RecipeContent ion-icon {
+  font-size: 28px;
+  color: #9a1a0a;
+  margin: -7px 0px;
+}
+
+.RecipeContent ion-text {
+  font-size: 16px;
+  color: #9a1a0a;
+  font-weight: bold;
+}
+
+.RecipeRefresh {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ViewsContent ion-col {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.MorefoodContent {
+  padding: 15px 0px;
+}
+
+.MorefoodBox {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 10px 0px;
+}
+
+.MorefoodBox .TabIcon {
+  margin: 0;
+}
+
+.MorefoodBox:hover.MorefoodBox ion-label {
+  color: #9a1a0a;
+}
+
+.badgesImg {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.badgesImg img {
+  width: 100%;
+  max-width: 80px;
+}
+
+.badgesImg ion-text {
+  color: #9a1a0a;
+}
+
+.verticalLine {
+  position: relative;
+  color: #9a1a0a;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.verticalLine::after {
+  content: "";
+  width: 2px;
+  height: 143px;
+  background-color: #0000002e;
+  position: absolute;
+  top: 25px;
+}
+
+/* some changes */
+.Banners {
+  width: 100% !important;
+}
+
+.productName {
+  font-size: 15px;
+  font-weight: bold;
+}
+
+#file-input {
+  display: none;
+}
+
+.EditprofileImg {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.EditprofileImg .ProfileImg {
+  width: 100%;
+  border-radius: 50%;
+  min-width: 130px;
+  max-width: 130px;
+  max-height: 130px;
+  min-height: 130px;
+  position: relative;
+  border: 10px solid #fff;
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+  border: 1px solid #ccc;
+}
+
+.image-upload {
+  position: absolute;
+  margin-left: 138px;
+  top: 89px;
+}
+
+/* Nutribuddy */
+
+.NutribuddyText {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  height: 600px;
+}
+
+.NutribuddyText ion-text {
+  font-size: 45px;
+  font-weight: bold;
+}
+
+.NutribuddyText ion-img {
+  width: 100%;
+  max-width: 130px;
+}
+
+/* Recipe product page */
+.RecipeImage {
+  position: relative;
+  border-radius: 25px;
+  width: 100%;
+  border: 1px solid #00000026;
+}
+
+.RecipeNonVeg {
+  max-width: 25px;
+  width: 100%;
+  position: absolute;
+  left: 18px;
+  top: 15px;
+}
+
+.ProfileGirl {
+  width: 100%;
+  max-width: 50px;
+  border-radius: 100px;
+}
+
+.RecipeProfile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.RecipeProfile ion-label {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.RecipeProfile ion-icon {
+  color: #9a1a0a;
+  width: 25px;
+}
+
+.profileBox {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.RecipeProName {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  padding-top: 25px;
+}
+
+.RecipeProName .GreenDesign {
+  padding: 10px 16px;
+}
+
+.RecipeProName .GreenDesign ion-icon {
+  width: 17px;
+  height: 17px;
+}
+
+.RecipeProName h1 {
+  margin: 0px;
+  font-weight: bold;
+}
+
+.RecipeProName .RecipeProfile ion-label,
+.RecipeProName .RecipeProfile span {
+  font-family: normal;
+  color: #9a1504;
+}
+
+.cookbtn ion-button {
+  padding: 0px 26px;
+  border-radius: 11px;
+}
+
+.Recipe-Accordian .recipe-acc-content {
+  background-color: #f8f6f4;
+  border-radius: 10px;
+  padding: 30px 10px;
+}
+
+.recipe-acc-content ion-label {
+  color: #9a1504;
+  font-weight: bold;
+}
+
+.recipe-acc-content ion-text {
+  white-space: normal;
+}
+
+.acc-heading {
+  font-size: 18px !important;
+  font-weight: bold;
+  color: #9a1a0a !important;
+}
+
+.acc-btn {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.acc-btn span {
+  background: #fff;
+  width: 10px;
+  height: 10px;
+  border-radius: 50px;
+  margin-right: 10px;
+}
+
+.cookbtn {
+  margin: 20px 0px;
+  border-color: #9a1a0a !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.review-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+  padding-top: 35px;
+}
+
+.review-btn ion-button {
+  background-color: grey;
+  color: #fff;
+  border-radius: 7px;
+}
+
+.cookIcon,
+.Recipespan {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.counter-recipe .icon-img {
+  width: 100%;
+}
+
+.RecipeProduct .MainProductThumb {
+  width: 100% !important;
+  margin-top: 15px;
+}
+
+.counter-recipe {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 10px 10px;
+}
+
+ul.Recipe-Star {
+  margin: 0px;
+  list-style-type: none;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+ul.Recipe-Star li {
+  color: #ffc109;
+  font-size: 18px;
+}
+
+.Recipe-Star span {
+  color: #000 !important;
+}
+
+.RecipePack p {
+  text-align: right;
+  color: #000;
+}
+
+.RecipeProductDetails {
+  padding: 15px 10px !important;
+  background-color: #f8f6f4;
+  border-radius: 0px 0px 10px 10px;
+}
+
+.RecipeProductDetails .ProductTitle {
+  min-height: 20px;
+  font-weight: bold !important;
+  color: #9a1504 !important;
+}
+
+.RecipeProductDetails.ProductTitle {
+  font-weight: bold !important;
+  color: #9a1504 !important;
+}
+
+.RecipeProductDetails .PriceText ion-icon {
+  background-color: #9a1a0a;
+  color: #ffffff;
+  padding: 8px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+}
+
+.SwiperHead {
+  font-weight: bold;
+  font-size: 22px;
+  color: #9a1504;
+}
+
+.HeartIcon ion-icon {
+  color: #9a1a0a;
+}
+
+.HeartIcon span {
+  margin-left: 5px;
+  color: #9a1a0a;
+}
+
+.profilepage {
+  background-color: whitesmoke;
+}
+
+/* GoToChef Contests */
+.GoingContest .SwiperHead {
+  color: #9a1a0a;
+  font-size: 25px;
+  text-align: center;
+}
+
+.GoingContest .RecipeSubmit {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.GoingContest .RecipeSubmit h1 {
+  font-size: 100px;
+  font-weight: bold;
+  margin: 0px;
+}
+
+.VeganContentImg {
+  max-width: 112px;
+  border: 1px solid #000;
+  padding: 10px;
+  border-radius: 20px;
+}
+
+.VeganContentImg img {
+  width: 100%;
+  height: 100%;
+}
+
+.VeganHeadingText {
+  color: #9a1a0a;
+  font-size: 24px;
+  padding: 0px;
+}
+
+.ParticipateBtn {
+  background: #9a1a0a;
+  padding: 10px 40px;
+  color: #fff;
+  border-radius: 10px;
+}
+
+.GoingContestProgress .progress-buffer-bar {
+  background-color: #9a1a0a;
+}
+
+.GoingContestProgress ion-progress-bar {
+  background-color: #af8b6e;
+  width: 185px;
+  margin-top: 20px;
+}
+
+.GoingContestProgress {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.GoingContestProgress p {
+  text-align: center;
+  margin: 6px 0px;
+}
+
+.GoingContestProgress span {
+  background-color: #9a1a0a;
+  border-radius: 57px;
+  padding: 11px 17px;
+  width: 71px;
+  height: 63px;
+  color: #fff;
+}
+
+.PriviousHead {
+  padding: 0px !important;
+  font-size: 20px;
+  color: #9a1a0a;
+}
+
+.SubmittedPrivious {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: flex-end;
+  gap: 5px;
+  padding-top: 5px;
+}
+
+.PriviousImg img {
+  border: 1px solid #000;
+  border-radius: 12px;
+  max-width: 120px;
+  width: 100%;
+}
+
+.datePrivious {
+  color: #9a1a0a;
+  font-size: 12px;
+  padding-top: 4px;
+}
+
+.SubmittedPrivious ion-text {
+  color: #9a1a0a;
+  font-size: 15px;
+}
+
+.SubmittedPrivious ion-button {
+  color: #fff;
+  font-size: 15px;
+  padding: 0px 3px;
+  background-color: #39a84a;
+  border-radius: 8px;
+  min-height: 12px;
+}
+
+.priviousColorChange ion-button {
+  background-color: #ea861e !important;
+}
+
+.RecipeDate {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.RecipeDate .SwiperHead {
+  padding: 0px;
+  font-size: 18px;
+}
+
+.RecipeDate ion-text {
+  color: #9a1a0a;
+  font-size: 16px;
+}
+
+.RecipeDateprize {
+  font-size: 16px;
+}
+
+.RecipeDateName {
+  font-size: 16px;
+  color: #9a1a0a;
+}
+
+.RecipeDateRecipe {
+  font-size: 15px;
+}
+
+.RecipeDateText .datePrivious {
+  font-size: 12px;
+  padding: 0px;
+  color: #000;
+}
+
+/* MyProfile */
+.MyProfileContent {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  align-items: center;
+  padding-bottom: 20px;
+}
+
+.MyProfileImg {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.ProfileData {
+  display: flex;
+  margin-bottom: 36px;
+  align-items: center;
+  justify-content: center;
+}
+
+.MyProfileImg img {
+  border-radius: 80px;
+}
+
+.ProfileFollowers {
+  border-right: 1px solid #000;
+  padding: 2px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 65px;
+}
+
+.ProfileFollowers ion-text {
+  height: 30px;
+  font-size: 13px;
+}
+
+.ProfileFollowers:last-child {
+  border-right: none;
+}
+
+.MyProfileImg ion-text {
+  color: #9a1a0a;
+}
+
+.MyprofileReview img {
+  width: 27px;
+}
+
+.MyprofileReview {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.MyprofileReview .GreenDesign {
+  padding: 6px 11px;
+}
+
+/* SubmitRecipe */
+
+.RecipeInput {
+  background: #f1f1f1;
+  border-radius: 8px;
+  margin-top: 7px;
+}
+
+.SubmitInput ion-text {
+  font-weight: bold;
+}
+
+.RecipeTextArea {
+  background: #f1f1f1;
+  border-radius: 8px;
+}
+
+.OuantityBox {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  gap: 5px;
+}
+
+.ountityBtn {
+  display: flex;
+  border: 1px solid #ccc;
+  border-radius: 32px;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+}
+
+.ountityBtn ion-button {
+  font-size: 24px;
+  width: 50px;
+}
+
+.OuantityContent {
+  background-color: #f1f1f1;
+  padding: 15px 10px;
+  margin: 4px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+}
+
+.ReciRow ion-icon {
+  color: #9a1a0a;
+}
+
+.SelectInput {
+  margin-right: 5px;
+}
+
+.SelectInput ion-icon {
+  color: #9a1a0a !important;
+}
+
+.ProBtn {
+  background-color: #ffffff;
+  padding: 8px 15px;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  box-shadow: 0 5px 10px rgb(0 0 0 / 10%);
+}
+
+.ProBtn ion-text {
+  margin: 0;
+}
+
+.RecipeTextArea ion-icon {
+  color: red;
+}
+
+.Recipebox {
+  padding: 10px;
+  margin-top: 5px;
+  height: 100px;
+}
+
+.MainSubmitRow {
+  display: flex;
+  gap: 15px;
+  justify-content: space-between;
+}
+
+.RecipeSelectImage {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.ActionInfo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 10%;
+}
+
+.ActionInfo ion-icon {
+  color: #9a1a0a;
+}
+
+.IngredientsInfo {
+  min-width: 50%;
+  width: 50%;
+}
+
+.IngredientsInfoMethod {
+  width: 100%;
+}
+
+.QuantityInfo {
+  width: 40%;
+}
+
+.IngredientsInfo ion-text,
+.QuantityInfo ion-text {
+  font-weight: bold;
+}
+
+/* ProductNameDetails */
+.ProductNameDetails {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #ddd;
+  padding: 10px 0;
+}
+
+.Detailslast-child {
+  border-bottom: none !important;
+}
+
+.cancelBtn ion-button {
+  background: red;
+  border-radius: 50px;
+  color: #fff;
+  padding: 4px 5px;
+  min-height: 8px;
+}
+
+.OrderDetailsProduct {
+  padding: 12px 15px;
+  box-shadow: none;
+  border: 1px dashed #9a1a0a;
+}
+
+.PriceTextDetails {
+  font-size: 17px;
+  font-weight: bold;
+}
+
+.ProductDetailImg {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pro-name {
+  margin-bottom: 10px;
+}
+
+.pro-name ion-text {
+  color: #9a1a0a;
+}
+
+.qwt-select {
+  width: fit-content;
+  border: 1px solid #ddd;
+  border-radius: 30px;
+  padding: 10px 20px;
+}
+
+/* Thank you */
+
+.OrderConfirm {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  text-align: center;
+  padding: 30px;
+}
+
+.OrderConfirm img {
+  width: 50%;
+  margin: 0 0 20px;
+}
+
+.OrderConfirm .Title {
+  font-size: 40px;
+  margin: 0 0 10px;
+}
+
+.OrderConfirm .subTitle {
+  font-size: 24px;
+  font-weight: 600;
+  margin: 0 0 15px;
+}
+
+.OrderConfirm .description {
+  font-size: 16px;
+  display: block;
+  line-height: 24px;
+  margin: 0 0 20px;
+}
+
+/* Thank you end */
+
+/* ArticalCard */
+.ArticalCard {
+  box-shadow: none;
+}
+
+.bottomArtical ion-text {
+  font-size: 9px;
+}
+
+.Articalpera ion-text {
+  font-size: 6px;
+}
+
+.bottomArtical .productRecipe {
+  padding-top: 3px;
+}
+
+.ArticalTextName {
+  font-size: 10px;
+  color: #9a1a0a;
+  font-weight: bold;
+}
+
+.ArticalTextDate {
+  font-size: 10px;
+  font-weight: bold;
+  color: #000;
+}
+
+.NoSubmitBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #eee;
+  padding: 10px;
+  border-radius: 20px;
+}
+
+.NoSubmitBtn ion-button {
+  color: #9a1a0a;
+  font-size: 20px;
+}
+
+.error-text {
+  font-size: 14px;
+  color: #ff0000;
+  margin-top: 8px;
+}
+
+/* NutribuddyStart */
+.ProgressBar {
+  display: flex;
+  flex-direction: column;
+  align-items: end;
+}
+
+.RangeTypelabel {
+  display: flex;
+  justify-content: end;
+  align-items: end;
+}
+
+.N-profileInput ion-input {
+  border: 1px solid #ccc;
+}
+
+.N-profileInput ion-select {
+  border: 1px solid #ccc;
+}
+
+.N-profileInput ion-button {
+  background-color: #f0ad4e;
+  color: #fff;
+  margin: auto;
+  width: 100%;
+}
+
+label.N-EditProfile {
+  width: 30px;
+  height: 30px;
+  background: #fff;
+  border: 1px solid #ccc;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.N-EditProfile .ProfileImg {
+  border-radius: 50% !important;
+}
+
+.N-ProfileEdit img {
+  max-width: 13px;
+  width: 100%;
+}
+
+.N-ProfileEdit .image-upload {
+  position: absolute;
+  margin-left: 96px;
+  top: 85px;
+}
+
+.N-VegNon ion-label {
+  padding-right: 10px;
+}
+
+.N-profileInput {
+  margin: 10px 0px;
+}
+
+.N-profileInput ion-label {
+  padding: 10px 0px;
+}
+
+.N-profileInput ion-input {
+  margin-top: 10px;
+}
+
+::-webkit-scrollbar {
+  display: none;
+}
+
+.FabBtn {
+  border: 1px solid #ccc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 7px;
+}
+
+.FabBtn ion-button {
+  background-color: #e7e6e8 !important;
+  border-radius: 55%;
+  padding: 17px -6px;
+  width: 50px;
+}
+
+.FabBtn ion-button ion-icon {
+  color: #000;
+}
+
+.AddToFoodSetting ion-icon {
+  background: #ccc;
+  border-radius: 50%;
+  padding: 5px;
+  color: #fff;
+}
+
+.AllergyBox {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  align-items: start;
+}
+
+.ImgIcon ion-icon {
+  padding: 20px;
+  background-color: #9a1504;
+  border-radius: 10px;
+  font-size: 40px !important;
+  color: #fff !important;
+}
+
+.ImgIcon img {
+  background-color: #9a1504;
+  border-radius: 10px;
+  min-width: 75px;
+  width: 100%;
+  height: 100%;
+}
+
+.ImgIcon ion-title {
+  white-space: normal;
+  font-size: 14px;
+  padding-top: 5px;
+  text-align: center;
+}
+
+.Orangebtn {
+  background-color: #ffa500 !important;
+  color: #fff;
+}
+
+.ImgBtn {
+  background-color: #ffa500;
+  border-radius: 10px;
+  color: #fff !important;
+  display: flex;
+  padding: 8px;
+}
+
+.ImgBtn ion-icon {
+  color: #fff;
+  font-size: 40px !important;
+}
+
+.SkipBtn {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.bottomText span {
+  font-size: 12px;
+  padding-top: 3px;
+}
+
+.FillCheckBox input[type="checkbox"] {
+  display: none;
+}
+
+.FillCheckBox input[type="checkbox"]:focus {
+  border: 2px solid red;
+}
+
+.DietPreFerns {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  width: 100%;
+}
+
+
+.FillCheckBox {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 5px;
+
+}
+
+.FillCheckBox img {
+  width: 100%;
+  object-fit: cover;
+  box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+  border-radius: 10px;
+}
+
+.qwt-select {
+  width: 100%;
+  border-radius: 0px;
+}
+
+.CardAdd {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding-bottom: 10px;
+}
+
+.StatementInfo {
+  white-space: break-spaces !important;
+}
+
+.ImgCheck label:before {
+  content: " ";
+  display: block;
+  position: absolute;
+  text-align: center;
+}
+
+.ImgCheck :checked+label img {
+  border: 2px solid #9a1504;
+  padding: 10px;
+}
+
+.UploadPicture ion-button {
+  background-color: #ccc;
+  border-radius: 10px;
+}
+
+.UploadPicture input[type="text"] {
+  box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+  margin-top: 10px;
+}
+
+.ImgCheck {
+  text-align: center;
+  max-width: 100px;
+  min-height: 110px;
+}
+
+.ImgCheck ion-button ion-icon {
+  font-size: 40px !important;
+}
+
+.ImgCheck ion-title {
+  white-space: normal;
+  font-size: 14px;
+  padding-top: 5px;
+}
+
+.ProgressBar ion-range {
+  width: 100%;
+}
+
+.range-custom-height {
+  height: 10px;
+  color: red;
+}
+
+.range-custom-height::-moz-range-thumb {
+  display: none !important;
+
+}
+
+.ImgIcon input[type="checkbox"] {
+  display: none;
+}
+
+.ImgIcon :checked+label ion-icon {
+  border: 2px solid #000;
+}
+
+.ImgIcon :checked+label img {
+  border: 2px solid #000;
+}
+
+.ImgIcon label:before {
+  content: " ";
+  display: block;
+  position: absolute;
+  padding: 10px;
+}
+
+.ImgIcon ion-text {
+  white-space: normal;
+  max-width: 100px;
+  text-align: center;
+  font-size: 14px;
+  padding-top: 5px;
+}
+
+.ImgIcon {
+  width: calc(15% - -10px);
+}
+
+#upload {
+  display: none;
+}
+
+.uploadPicture-button {
+  position: relative;
+  overflow: hidden;
+}
+
+.uploadPicture-button .UploadBtn {
+  display: inline-block;
+  padding: 8px 38px;
+  background-color: #0000008f;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+#fileUpload input,
+#NbUpload input {
+  max-width: 180px;
+  height: 29px;
+  margin-top: 10px;
+  margin-bottom: 0px !important;
+  outline: none;
+  border: none;
+}
+
+.uploadPicture-button input[type=file] {
+  font-size: 100px;
+  position: absolute;
+  left: 0;
+  top: 0;
+  opacity: 0;
+}
+
+.uploadPicture-button ion-input {
+  box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+  max-width: 180px;
+  background-color: #ccc;
+  margin-top: 10px;
+}
+
+.ImgIcon label {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* NutribuddyEnd */
+
+/* Add product Modal start */
+
+.addCartModal {
+  --ion-background-color: transparent;
+}
+
+.ForgotModal {
+  --ion-background-color: transparent !important;
+}
+
+.addCartModal::part(content) {
+  backdrop-filter: blur(5px);
+}
+
+.addCart-modalContent {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+}
+
+.addCart-modalPop {
+  background: #fff;
+  border-radius: 10px;
+}
+
+.addCart-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  border-bottom: 1px solid #ccc;
+}
+
+.addCart-modalBody {
+  padding: 20px;
+}
+
+.qwt-select {
+  width: 100%;
+  border-radius: 0px;
+}
+
+.AddVariant {
+  display: flex;
+  gap: 10px;
+  padding: 10px 0;
+}
+
+/* Add product Modal end */
+
+.blank-btn {
+  min-height: auto;
+  height: auto;
+}
+
+.blank-btn::part(native) {
+  padding: 0;
+}
+
+.numCounter {
+  position: relative;
+}
+
+.numCounter span {
+  position: absolute;
+  top: 0px;
+  left: 20px;
+  background: #8f1a1d;
+  padding: 4px;
+  border-radius: 100%;
+  min-width: 21px;
+  color: #fff;
+  font-size: 9px;
+}
+
+.InputGroupList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.InputItem {
+  width: 100%;
+}
+
+/* Add product page start */
+.add-product-profile {
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.box-shadow {
+  box-shadow: rgba(0, 0, 0, 0.1) 0px 10px 15px -3px, rgba(0, 0, 0, 0.05) 0px 4px 6px -2px;
+}
+
+.box-shadow ion-label {
+  white-space: pre-wrap !important;
+}
+
+.InputItem ion-input input {
+  padding: 10px 0 !important;
+  border-bottom: 1px solid #ddd !important;
+}
+
+.InputItem ion-select {
+  padding: 10px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.ForgotModal .loginContainer .title {
+  padding: 30px 0px 0px 0px;
+}
+
+/* FoodStyle page start */
+
+
+ul {
+  list-style-type: none;
+}
+
+.LifeStyle {
+  display: inline-block;
+}
+
+.LifeStyle input[type="checkbox"] {
+  display: none;
+}
+
+.LifeStyle label {
+  box-shadow: rgba(0, 0, 0, 0.1) 0px 10px 15px -3px, rgba(0, 0, 0, 0.05) 0px 4px 6px -2px;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  position: relative;
+  margin: 10px;
+  cursor: pointer;
+}
+
+.LifeStyle label:before {
+  background-color: white;
+  color: white;
+  content: " ";
+  display: block;
+  border-radius: 50%;
+  border: 1px solid grey;
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  width: 25px;
+  height: 25px;
+  text-align: center;
+  line-height: 28px;
+  transition-duration: 0.4s;
+  transform: scale(0);
+}
+
+.LifeStyle label img {
+  height: 100px;
+  width: 100px;
+  transition-duration: 0.2s;
+  transform-origin: 50% 50%;
+  object-fit: cover;
+}
+
+.LifeStyle :checked+label {
+  border-color: #ddd;
+}
+
+.LifeStyle :checked+label:before {
+  content: "✓";
+  background-color: #9a1504;
+  transform: scale(1);
+}
+
+.LifeStyle :checked+label img {
+  transform: scale(0.9);
+  /* box-shadow: 0 0 5px #333; */
+  z-index: -1;
+}
+
+.LifeStyle ion-text {
+  text-align: center;
+}
+
+.StatementInfo ion-checkbox {
+  margin: 0px 10px 0px 0px;
+}
+
+.StatementInfo ion-label {
+  font-size: 20px;
+}
+
+.loginContainer form {
+  width: 100%;
+}
+
+.RecipeBtn {
+  width: 100%;
+  height: 100%;
+}
+
+.paymentMethode {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.paymentMethode ion-text {
+  display: block;
+  width: 100%;
+  margin: 0 0 10px;
+}
+
+.paymentMethode ion-radio-group {
+  display: flex;
+  width: 100%;
+  gap: 24px;
+}
+
+.paymentMethode ion-radio-group ion-item {
+  width: 100%;
+}
+
+/* write message */
+
+.writeReviewContainer {
+  display: flex;
+  flex-direction: column;
+  max-height: 90vh;
+}
+
+.PopHead {
+  padding: 20px;
+  background: rgb(143 26 29 / 10%);
+}
+
+.PopHead ion-text {
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.writeReviewContainer {
+  display: flex;
+  flex-direction: column;
+  max-height: 90vh;
+}
+
+.PopBody {
+  flex: 1;
+  overflow: auto;
+  padding: 20px;
+}
+
+.InfoBlock ion-title {
+  padding: 0;
+  font-size: 18px;
+  margin: 0 0 15px;
+}
+
+.ratingBox {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 10px;
+  width: 100%;
+}
+
+.ratingBox svg {
+  width: 24px;
+  height: 24px;
+}
+
+.ratingBox ion-text {
+  font-size: 14px;
+}
+
+.ratingbox-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.ratingbox-grid .ratingBox {
+  width: calc(50% - 8px);
+}
+
+.ratingbox-grid .ratingBox .error-message {
+  margin: 0;
+}
+
+.ml-10 {
+  margin-left: 10px;
+}
+
+#Cover-Profile {
+  display: none;
+}
+
+input#Cover-Profile1 {
+  display: none;
+}
+
+input#Cover-Profile2 {
+  display: none;
+}
+
+label.cover-img-upload img {
+  width: 100%;
+  min-width: 400px;
+  height: 200px;
+  object-fit: cover;
+}
+
+label.cover-img-upload ion-text {
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5px;
+}
+
+.tagArea {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  height: auto;
+  min-height: 50px;
+}
+
+.tagArea .ProBtn ion-button::part(native) {
+  padding: 0;
+}
+
+.tagArea .ProBtn ion-button ion-icon {
+  margin: 0;
+  font-size: 16px;
+}
+
+.timeSelectBox {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 10px;
+}
+
+.timeSelectBox ion-select::part(icon) {
+  display: none;
+}
+
+.suggestionList {
+  padding: 15px;
+  background: #f1f1f1;
+}
+
+.suggestionList ion-item {
+  --background: transparent;
+}
+
+.TagsInput-block {
+  padding: 10px 15px;
+  background: #f1f1f1;
+  min-height: 50px;
+  display: flex;
+  align-items: center;
+  border-radius: 8px;
+}
+
+.TagsInput-block input {
+  border: 0;
+  background: transparent;
+  outline: none;
+}
+
+.TagsInput-block .react-tagsinput>span {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.TagsInput-block .react-tagsinput-tag {
+  padding: 8px 15px;
+  background: #fff;
+  border-radius: 30px;
+  box-shadow: 0 5px 10px rgb(0 0 0 / 10%);
+}
+
+.TagsInput-block .react-tagsinput-remove {
+  display: inline-flex;
+  margin-left: 10px;
+  align-items: center;
+  justify-content: center;
+  line-height: normal;
+}
+
+.TagsInput-block .react-tagsinput-remove:after {
+  content: '\e5cd';
+  font-family: 'Material Icons';
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  top: 2px;
+}
+
+.px-0 {
+  padding-left: 0;
+  padding-right: 0;
+}
+
+.inputsGroup {
+  display: flex;
+  gap: 15px;
+}
+
+.inputsGroup .actionBox {
+  display: flex;
+  align-items: flex-end;
+}
+
+.inputsGroup .inputBox {
+  width: 100%;
+}
+
+.MyRecipeCard .vegIcon {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: absolute;
+  z-index: 9;
+  width: 90%;
+  padding: 0px 10px;
+}
+
+.MyRecipeCard .saveIcon {
+  width: 100%;
+  max-width: 50px;
+  height: 40px !important;
+  min-height: auto;
+  --overflow: visible;
+
+}
+
+.MyRecipeCard .vegIcon img {
+  max-width: 20px;
+  width: 40px;
+  border-radius: 0px !important;
+}
+
+.Draft-Edit {
+  display: flex;
+  flex-direction: column;
+  margin-right: -20px;
+  right: 0px;
+}
+
+.save-btn {
+  width: 100%;
+  max-width: 50px;
+  height: 40px !important;
+  min-height: auto;
+  --overflow: visible;
+}
+
+.edit-btn {
+  margin: -10px 0px 0px 0px;
+  width: 100%;
+  max-width: 50px;
+  height: 40px !important;
+  min-height: auto;
+  --overflow: visible;
+}
+
+.image-upload input {
+  display: none;
+}
+
+.topImage {
+  position: relative;
+}
+
+.topIcon {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.topIcon .iconTop {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.review-award {
+  text-align: center;
+}
+
+.review-award .line {
+  width: 153px;
+  height: 1px;
+  background: #00000052;
+  margin: 10px auto;
+}
+
+.review-lock {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+}
+
+.review-help {
+  position: relative;
+}
+
+.about-profile {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.about-profile span {
+  margin-right: 10px;
+  font-size: 20px;
+  color: #9a1504;
+}
+
+.about-name {
+  color: #9a1504;
+}
+.SocialArtical{
+  display: flex;
+  gap: 18px;
+  justify-content: center;
+  margin-top: 13px;
+}
+.SocialArtical ion-button img {
+  height: 28px;
+}
+.trashIcon{
+  position: absolute;
+  top: 0px;
+  right: -30px;
+}
+.LikeIcon{
+  color: #9a1504;
+}
+
+.TextGray{
+  color: #0000007a;
+}
+.TextDanger{
+  color:  #9a1504;
+}
+.click-here{
+display: flex;
+align-items: center;
+}
+/* src/components/Table.css */
+
+.custom-grid {
+  padding: 20px;
+}
+
+.custom-row {
+  border: 1px solid red;
+  padding: 10px;
+}
+
+.custom-row ion-col {
+  text-align: center;
+  padding: 10px;
+}
+
+.custom-row ion-col:first-child {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.ListBlock {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  gap: 15px;
+  border: 1px solid #ccc;
+  padding: 15px;
+  border-radius: 10px;
+}
+.list-recipe{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.list-review {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  margin: 5px 0px;
+  border-radius: 10px;
+}
+.list-box{
+  width: 100%;
+}
+.list-review .review-count{
+  border: 1px solid #9a1504;
+  padding: 10px;
+  border-radius: 100px;
+  width: 10px;
+  height: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.IconHome{
+  max-width: 500px;
+}
